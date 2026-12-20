@@ -1,0 +1,7 @@
+*.log
+.env
+*.key
+*.pem
+*.crt
+__pycache__/
+.DS_Store
