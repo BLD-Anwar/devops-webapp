@@ -32,8 +32,17 @@ class Handler(BaseHTTPRequestHandler):
                 <h1>{NAME}</h1>
                 <h2>Welcome to our DevOps Project!</h2>
                 <p>App is running successfully.</p>
+
+                <hr>
+
+                <h3>About Our Project</h3>
+                <p>This project demonstrates DevOps deployment,
+                monitoring and automation.</p>
+
+                <h3>Contact Information</h3>
+                <p>Email: admin@devops.local</p>
                 """
-            )
+                )
 
         # Page not found
         else:
