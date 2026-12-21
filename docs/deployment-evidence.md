@@ -66,9 +66,14 @@ This is WSL host-firewall evidence, not independent VM firewall testing.
 - Detailed evidence: docs/troubleshooting.md
 
 ## 9. Automation Script
-- setup.sh Bash syntax validation: passed.
-- Full setup.sh execution: not performed.
-- Deployment steps were performed and verified manually in WSL.
+- WSL-compatible setup.sh syntax validation: passed.
+- Executed successfully using: sudo ./setup.sh
+- Package installation and application configuration completed.
+- webapp, nginx and cron services reported active.
+- Final /health test returned {"status": "ok"}.
+- WSL detection correctly skipped UFW activation and SSH changes.
+- Fresh independent VM installation was not tested.
+
 
 ## 10. Limitations
 This project was deployed and tested in WSL2 Ubuntu.
